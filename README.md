@@ -118,7 +118,7 @@ All fields are described on the actor's **Input** tab.
 
 ## Price
 
-$4 per 1,000 websites where contacts were found; sites with nothing are free. Apify's paid plans get 10% to 30% off. Each run also has Apify's standard $0.00005 start charge.
+$1.50 per 1,000 websites where contacts were found; sites with nothing are free. Apify's paid plans get 10% to 30% off. Each run also has Apify's standard $0.00005 start charge.
 
 ## Limits
 
