@@ -1,0 +1,14 @@
+{
+  "name": "website-email-extractor",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Give it a list of company websites, get back the emails, phone numbers and social profiles each one publishes, with the contact page they came from. Decodes Cloudflare-protected emails, filters junk matches and drops addresses at domains that cannot receive mail.",
+  "scripts": {
+    "start": "node example.mjs"
+  },
+  "dependencies": {
+    "apify-client": "^2.9.0"
+  },
+  "license": "MIT"
+}
